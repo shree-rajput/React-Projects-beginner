@@ -1,0 +1,31 @@
+body{
+  margin: 0;
+  padding: 0;
+  margin-top: 0;
+}
+
+.header{
+  justify-content: space-between;
+  background-color: aquamarine;
+  display: flex;
+}
+
+.link ul li {
+  display: inline;
+}
+.link{
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+  margin: 10px;
+}
+.link:hover{
+  color: blue;
+}
+.active{
+  font-weight: bold;
+  color: red;
+}
+.link ul {
+  list-style-type: none;
+}
